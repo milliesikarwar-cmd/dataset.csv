@@ -1,0 +1,24 @@
+import pandas as pd
+
+# #Creating Dataset
+
+# data = {
+
+# "Student_ID": [1001,1002,1003,1004,1005] ,
+# "Name":["Aman", "Kirti", "Kabir", "Manik","Sam "] ,
+# "Age": [19,21,20,18,19 ],
+# "Course": ["Btech", "Btech", "Btech" , "Btech" , "Btech"],
+# "Marks": [ 77,82,65,97,86],
+# "City" : [ "Mumbai","Delhi","Pune","Chennai", "Bhopal"],
+
+# }
+
+# #Convert to Dataframe 
+# df=pd.DataFrame(data)
+
+# #Display Data 
+# print(df)
+
+# #Save to CSV file
+# df.to_csv("student_data.csv", index=False)
+
